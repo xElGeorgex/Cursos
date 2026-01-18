@@ -1,0 +1,83 @@
+
+a=10
+b=20
+c=30
+resultadoFinal=a+b-c
+print(resultadoFinal)
+
+-------------------------
+
+celsius=25.5 
+fahrenheit=celsius*(9/5)+32
+print(fahrenheit)
+
+---------------------------
+
+numero_complejo=4+7j
+print(type(numero_complejo))
+
+----------------------------
+
+mi_numero=5
+raiz_cuadrada=mi_numero**2
+print(raiz_cuadrada)
+
+---------------------------
+
+saludo='Hola'
+nombre='Jorge'
+mensajeCompleto=saludo+' '+nombre
+print(mensajeCompleto)
+
+----------------------------------
+
+frase='¿Te gustó más "El Padrino" o "El Padrino II"?'
+print(frase)
+
+------------------------------
+
+a = "3"
+b = "4"
+suma=int(a)+int(b)
+print(suma)
+
+-----------------------------
+
+condicion1=True
+condicion2=False
+condicion3=True
+print((condicion1 and condicion2) or condicion3)
+
+-----------------------------
+
+num1=10
+num2=3
+print(num1>num2)
+
+------------------------------
+
+numeros = [1, 2, 3, 4, 5] 
+print(numeros)
+numeros.append(6)
+print(numeros)
+numeros.pop(0)
+print(numeros)
+numeros.insert(1,7)
+print(numeros)
+numeros.sort()
+print(numeros)
+
+
+------------------------------
+
+mi_primera_tupla=(1,2,3)
+print(mi_primera_tupla[1])
+
+-----------------------------
+
+edades = {"Juan": 28, "Elena": 32, "Marcos": 17}
+print(edades['Elena'])
+edades['Juan']=29
+print(edades['Juan'])
+edades['Luisa']=25
+print(edades)
